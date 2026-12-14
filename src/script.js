@@ -1,10 +1,14 @@
 //This is the UI logic
+class UserInterface {
+  constructor() {}
 
- function greetUser() {
-    const input = document.getElementById('userInput').value;
-
-    const message = generateGreeting(input);
-
+  static UIgreetUser() {
+    const message = generateGreeting(document.getElementById('userInput').value);
     document.getElementById('output').innerText = message;
-
   }
+}
+
+if (typeof module !== 'undefined') {
+  module.exports = { UserInterface};
+}
+
