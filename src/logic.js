@@ -1,4 +1,6 @@
 //Testable logic separated from UI logic
+//const{ UserInterface } = require('../src/script');
+//var userInterface = new UserInterface();
 
 function generateGreeting(name) {
   if (!name || name.trim() === '') {

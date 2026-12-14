@@ -1,9 +1,9 @@
 # CMP1139 Introduction to Software Engineering Project
 
-## 📌 Overview
+## Overview
 This is the workshop 'problem based learning' project for building a web application.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Install dependencies
 npm install
@@ -17,11 +17,5 @@ npm run dev
 ### Run tests
 npm test
 
-## 🌐 App URL
-[comment]:(http://localhost:3000)
-
-## 👥 Team Members
-- Name – Role
-
-## 📄 Documentation
+## Documentation
 See `/docs` folder

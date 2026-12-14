@@ -1,5 +1,4 @@
 //Tests for the logic function
-
 const { generateGreeting } = require('../src/logic');
 
 describe('generateGreeting', () => {
